@@ -1,0 +1,6 @@
+@TransactionIngestor_HostAddress = http://localhost:5105
+
+GET {{TransactionIngestor_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
